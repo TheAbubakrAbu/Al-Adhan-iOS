@@ -4,6 +4,8 @@
 
 Never miss a prayer with **Al-Adhan**! Accurate prayer times, a prayer tracker, Qibla, and Traveling Mode, anywhere, anytime.
 
+[![App Store version](https://img.shields.io/itunes/v/6475015493?label=App%20Store&logo=apple&logoColor=white&color=0D96F6)](https://apps.apple.com/us/app/al-adhan-prayer-times/id6475015493) ![iPhone, iPad, Mac and Apple Watch](https://img.shields.io/badge/iPhone%20%C2%B7%20iPad%20%C2%B7%20Mac%20%C2%B7%20Apple%20Watch-000000?logo=apple&logoColor=white) ![SwiftUI](https://img.shields.io/badge/SwiftUI-F05138?logo=swift&logoColor=white) [![License: MIT](https://img.shields.io/github/license/TheAbubakrAbu/Al-Adhan-iOS?color=97CA00)](LICENSE)
+
 Created by **Abubakr Elmallah**, who was a **17-year-old** high school student when this app was published on the App Store on **December 31, 2023**.
 
 [**Download Al-Adhan on the App Store here**](https://apps.apple.com/us/app/al-adhan-prayer-times/id6475015493?platform=iphone)
