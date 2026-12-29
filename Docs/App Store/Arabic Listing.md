@@ -11,10 +11,10 @@ Modeled on Al-Islam's `Docs/App Store/Arabic Listing.md`, whose style and glossa
 |---|---|---|
 | Name | 30 | No |
 | Subtitle | 30 | No |
-| Keywords | 100 | No |
 | Promotional Text | 170 | Yes |
 | Description | 4,000 | No |
 | What's New | 4,000 | No |
+| Keywords | 100 | No |
 
 ## Guidelines
 
@@ -45,31 +45,8 @@ Modeled on Al-Islam's `Docs/App Store/Arabic Listing.md`, whose style and glossa
 
 ## 1. Name
 
-Names are unique across the store, so a bare الأذان will not be accepted. Each option keeps الأذان first,
+Names are unique across the store, so a bare الأذان will not be accepted. The name keeps الأذان first,
 then a short descriptor after a separator, as the English name does with "|".
-
-**Recommended:**
-
-```
-الأذان | مواقيت الصلاة
-```
-
-**22 / 30 characters.**
-
-The English name word for word. مواقيت الصلاة is the most searched prayer phrase in Arabic, and the
-subtitle carries the Qibla and the Hijri calendar.
-
-**Alternate A:**
-
-```
-الأذان | أوقات الصلاة
-```
-
-**21 / 30 characters.**
-
-The other common phrasing. With it, swap اوقات in the keyword field for مواقيت.
-
-**Alternate B:**
 
 ```
 الأذان | مواقيت الصلاة، القبلة
@@ -77,68 +54,23 @@ The other common phrasing. With it, swap اوقات in the keyword field for م�
 
 **30 / 30 characters.**
 
-Puts the Qibla in the name and sits exactly at the limit. Pair it with a subtitle that does not repeat
-القبلة, for example التقويم الهجري، الأذكار، رمضان (30 characters), and in the keyword field replace رمضان
-(now in the subtitle) with اتجاه.
+The English name plus the Qibla, the same shape as the Urdu name. مواقيت الصلاة is the most searched
+prayer phrase in Arabic, and the Qibla goes in the name, where search weighs words most; the subtitle is
+then free for the Hijri calendar, the adhkar and Ramadan.
 
 ## 2. Subtitle
 
-**Recommended** (with the recommended name):
-
 ```
-اتجاه القبلة، التقويم الهجري
-```
-
-**28 / 30 characters.**
-
-Two phrases people type whole: اتجاه القبلة for the compass, التقويم الهجري for the Hijri calendar, its
-events and Ramadan. A comma between them, so no word carries an attached و.
-
-**Alternate:**
-
-```
-متتبع الصلوات، القبلة، الأذكار
+التقويم الهجري، الأذكار، رمضان
 ```
 
 **30 / 30 characters.**
 
-Leads with the prayer tracker, as the English description does. No shadda (the app's label is متتبّع
-الصلاة; the plural keeps الصلاة from repeating the name). With it, the keyword field loses the Hijri
-calendar's phrase: replace بوصلة with تقويم so "تقويم هجري" still matches.
+Three searches people type whole, none repeating the name: التقويم الهجري for the Hijri calendar and its
+events, الأذكار for the adhkar and dua collections, and رمضان for the Ramadan Live Activity (suhoor and
+iftar) and the imsakiyah. Commas between them, so no word carries an attached و.
 
-## 3. Keywords
-
-Written for the recommended name and subtitle. No word repeats one of theirs (الأذان، مواقيت، الصلاة،
-اتجاه، القبلة، التقويم، الهجري); as in Al-Islam's field, a word without ال or without its hamza is a search
-term of its own. If an alternate ships, re-check that and swap in the words it dropped.
-
-```
-اذان,اوقات,صلاة,قبلة,هجري,اذكار,دعاء,تسبيح,حصن,مسلم,رمضان,امساكية,عيد,مسجد,حلال,منبه,الفجر,مكة,بوصلة
-```
-
-**100 / 100 characters.**
-
-Why these terms:
-- **اذان، اوقات، صلاة:** أذان as it is usually typed, without the hamza; اوقات pairs with the name's الصلاة
-  for "اوقات الصلاة", searched as often as مواقيت الصلاة; صلاة without ال for "صلاة الفجر", "صلاة الجمعة"
-  and the like.
-- **قبلة، بوصلة، مكة:** the subtitle's word without ال, "بوصلة القبلة", and "اتجاه مكة", which many type
-  instead of القبلة (the At a Glance board shows the distance to Makkah).
-- **هجري، رمضان، امساكية، عيد:** "تقويم هجري"; the Ramadan Live Activity for suhoor and iftar; the prayer
-  calendar of the next thirteen months, exportable as PDF, which serves as an imsakiyah; the Islamic
-  calendar's Eid dates and their notifications.
-- **اذكار، دعاء، تسبيح، حصن، مسلم:** the adhkar and dua collections and the tasbih counter; with حصن, مسلم
-  covers "حصن المسلم" and also matches the audience.
-- **مسجد، حلال:** the Masjid and Halal Food locators.
-- **منبه، الفجر:** "منبه الصلاة" and "اذان الفجر", the alarm searches that adhan notifications answer.
-
-Left out for room, to rotate in from App Analytics: الاذان، اسلامي، صيام، سحور، افطار، سبحة، متتبع، قصر (for
-"قصر الصلاة", Traveling Mode). Deliberately excluded, as in the English `Keywords.md`: قرآن، تفسير، حديث،
-قارئ, and تجويد (the Islam tab has Tajweed Foundations, but no Quran reader, so most people who search it
-would be disappointed); those searches belong to Al-Islam and Al-Quran. If Apple's Arabic search turns out to
-fold the hamza (أ to ا) or to ignore ال, اذان، صلاة، قبلة and هجري are redundant and are the first to swap.
-
-## 4. Promotional Text
+## 3. Promotional Text
 
 Leads with the Arabic interface. Update it with the next release like the English one.
 
@@ -148,7 +80,7 @@ Leads with the Arabic interface. Update it with the next release like the Englis
 
 **149 / 170 characters.**
 
-## 5. Description
+## 4. Description
 
 An Arabic rendering of `App Store Description.md`, section for section, with the English ALL-CAPS headers as
 short Arabic headings on their own lines. Three differences from the English: the "Prayer Sky widget" is
@@ -205,7 +137,7 @@ tab); and a line on the Arabic interface opens على طريقتك, as in Al-Isl
 
 **3,300 / 4,000 characters.**
 
-## 6. What's New
+## 5. What's New
 
 Version 2.6.6, the release that adds the Arabic interface. The Arabic interface and the choice of
 language come first, unchanged; the language section gains one line saying the app speaks Urdu too
@@ -260,6 +192,40 @@ Translation notes:
 ```
 
 **2,006 / 4,000 characters.**
+
+## 6. Keywords
+
+Written for the name and subtitle above. No word repeats one of theirs (الأذان، مواقيت، الصلاة،
+القبلة، التقويم، الهجري، الأذكار، رمضان); as in Al-Islam's field, a word without ال or without its hamza is a search
+term of its own.
+
+```
+اذان,اوقات,صلاة,قبلة,هجري,اذكار,دعاء,تسبيح,حصن,مسلم,اتجاه,امساكية,عيد,مسجد,حلال,منبه,الفجر,مكة,بوصلة
+```
+
+**100 / 100 characters.**
+
+Why these terms:
+- **اذان، اوقات، صلاة:** أذان as it is usually typed, without the hamza; اوقات pairs with the name's الصلاة
+  for "اوقات الصلاة", searched as often as مواقيت الصلاة; صلاة without ال for "صلاة الفجر", "صلاة الجمعة"
+  and the like.
+- **اتجاه، قبلة، بوصلة، مكة:** "اتجاه القبلة" with the name's القبلة, the name's word without ال, "بوصلة
+  القبلة", and "اتجاه مكة", which many type instead of القبلة (the At a Glance board shows the distance to
+  Makkah).
+- **هجري، امساكية، عيد:** "تقويم هجري" (the subtitle has the form with ال); the prayer
+  calendar of the next thirteen months, exportable as PDF, which serves as an imsakiyah; the Islamic
+  calendar's Eid dates and their notifications.
+- **اذكار، دعاء، تسبيح، حصن، مسلم:** the adhkar and dua collections (اذكار is the subtitle's word without
+  ال and its hamza) and the tasbih counter; with حصن, مسلم
+  covers "حصن المسلم" and also matches the audience.
+- **مسجد، حلال:** the Masjid and Halal Food locators.
+- **منبه، الفجر:** "منبه الصلاة" and "اذان الفجر", the alarm searches that adhan notifications answer.
+
+Left out for room, to rotate in from App Analytics: الاذان، اسلامي، صيام، سحور، افطار، سبحة، متتبع، قصر (for
+"قصر الصلاة", Traveling Mode). Deliberately excluded, as in the English `Keywords.md`: قرآن، تفسير، حديث،
+قارئ, and تجويد (the Islam tab has Tajweed Foundations, but no Quran reader, so most people who search it
+would be disappointed); those searches belong to Al-Islam and Al-Quran. If Apple's Arabic search turns out to
+fold the hamza (أ to ا) or to ignore ال, اذان، صلاة، قبلة، هجري and اذكار are redundant and are the first to swap.
 
 ## Glossary
 

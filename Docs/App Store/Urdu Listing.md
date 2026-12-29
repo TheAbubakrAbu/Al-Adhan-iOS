@@ -13,10 +13,10 @@ Modeled on this folder's `Arabic Listing.md` (its structure and its claims) and 
 |---|---|---|
 | Name | 30 | No |
 | Subtitle | 30 | No |
-| Keywords | 100 | No |
 | Promotional Text | 170 | Yes |
 | Description | 4,000 | No |
 | What's New | 4,000 | No |
+| Keywords | 100 | No |
 
 ## Guidelines
 
@@ -57,10 +57,8 @@ Modeled on this folder's `Arabic Listing.md` (its structure and its claims) and 
 
 ## 1. Name
 
-Names are unique across the store, so a bare الاذان will not be accepted. Each option keeps الاذان first,
+Names are unique across the store, so a bare الاذان will not be accepted. The name keeps الاذان first,
 then a short descriptor after a separator, as the English name does with "|".
-
-**Recommended:**
 
 ```
 الاذان | نماز کے اوقات، قبلہ
@@ -72,33 +70,7 @@ The English name, plus the Qibla. "نماز کے اوقات" is how Urdu says pr
 phrase; it stays whole, کے included, in case Apple's Urdu search does not drop it. There is room left for
 قبلہ, the second thing people come for, so the subtitle can carry the Hijri calendar and Ramadan.
 
-**Alternate A:**
-
-```
-الاذان | نماز کے اوقات
-```
-
-**22 / 30 characters.**
-
-The English name word for word. Pair it with a subtitle that takes the Qibla, for example
-سمت قبلہ، ہجری کیلنڈر، رمضان (28 characters), and in the keyword field replace سمت and رمضان (now in the
-subtitle) with سحری and افطار (100 characters, the limit).
-
-**Alternate B:**
-
-```
-الاذان | اوقات نماز، قبلہ
-```
-
-**25 / 30 characters.**
-
-The other common phrasing (اوقاتِ نماز, written without its zer): the same words without کے. The subtitle and
-keywords below stay as they are. Prefer it only if App Analytics shows "اوقات نماز" outsearching "نماز کے
-اوقات".
-
 ## 2. Subtitle
-
-**Recommended** (with the recommended name):
 
 ```
 ہجری کیلنڈر، سحری و افطار
@@ -111,54 +83,7 @@ Ramadan Live Activity, which counts down to both. With the name's اوقات it 
 اوقات", a phrase Urdu searches use every Ramadan. In Urdu و is a word of its own, so nothing is attached to
 سحری or افطار.
 
-**Alternate:**
-
-```
-نماز ٹریکر، ہجری کیلنڈر، اذکار
-```
-
-**30 / 30 characters.**
-
-Leads with the prayer tracker, as the English description does. It repeats the name's نماز (5 characters) to
-keep the app's label نماز ٹریکر whole. With it, the keyword field replaces ٹریکر and اذکار (now in the
-subtitle) with سحری and افطار (98 characters).
-
-## 3. Keywords
-
-Written for the recommended name and subtitle. No word repeats one of theirs (الاذان، نماز، کے، اوقات، قبلہ،
-ہجری، کیلنڈر، سحری، و، افطار); as in the Arabic field, a word without ال (اذان) or in another form (وقت beside
-اوقات, سحر beside سحری) is a search term of its own. If an alternate ships, re-check that and swap in the
-words it dropped.
-
-```
-اذان,وقت,فجر,الارم,ٹریکر,سمت,نما,کمپاس,مکہ,اسلامی,چاند,رمضان,سحر,روزہ,عید,اذکار,دعا,تسبیح,مسجد,حلال
-```
-
-**99 / 100 characters.**
-
-Why these terms:
-- **اذان، وقت، فجر، الارم:** اذان as Urdu writes it, without the name's ال ("فجر کی اذان"); وقت, the singular,
-  for "نماز کا وقت" and "مغرب کا وقت" (the name has the plural اوقات); فجر and الارم for "فجر الارم" and
-  "نماز الارم", the alarm searches that adhan notifications answer.
-- **ٹریکر:** with the name's نماز, the app's own label نماز ٹریکر.
-- **سمت، نما، کمپاس، مکہ:** with the name's قبلہ, "سمت قبلہ" for the direction, "قبلہ نما" and "قبلہ کمپاس"
-  for the compass (Urdu calls it both ways), and "مکہ کی سمت" (the At a Glance board shows the distance to
-  Makkah).
-- **اسلامی، چاند:** with the subtitle's کیلنڈر, "اسلامی کیلنڈر"; "چاند کی تاریخ", the everyday Urdu for the
-  Hijri date, which also finds the 3D moon.
-- **رمضان، سحر، روزہ، عید:** the Ramadan Live Activity; سحر for "سحر و افطار", the other common phrasing
-  beside the subtitle's سحری; fasting (the At a Glance board's fasting window); the Islamic calendar's Eid
-  dates and their notifications.
-- **اذکار، دعا، تسبیح:** the adhkar and dua collections (Hisn al-Muslim among them) and the tasbih counter.
-- **مسجد، حلال:** the Masjid and Halal Food locators.
-
-Left out for room, to rotate in from App Analytics: افطاری، حصن، المسلم، جمعہ، قصر (for "نماز قصر",
-Traveling Mode)، تاریخ، مسلمان، وال پیپر. Deliberately excluded, as in the English `Keywords.md`: قرآن، تفسیر،
-حدیث، قاری، سورت، پارہ, and تجوید (the Islam tab has Tajweed Foundations, but no Quran reader, so most people
-who search it would be disappointed); those searches belong to Al-Islam and Al-Quran. If Apple's Urdu search
-turns out to match اذان inside الاذان, or سحر inside سحری, those two are redundant and are the first to swap.
-
-## 4. Promotional Text
+## 3. Promotional Text
 
 Leads with the Urdu interface. Update it with the next release like the English one. Siri has no Urdu, so
 where the Arabic text offers Siri in Arabic, this one offers the prayer notifications in Urdu.
@@ -169,7 +94,7 @@ where the Arabic text offers Siri in Arabic, this one offers the prayer notifica
 
 **143 / 170 characters.**
 
-## 5. Description
+## 4. Description
 
 An Urdu rendering of the Arabic listing's Description (itself `App Store Description.md`, section for
 section), with the English ALL-CAPS headers as short Urdu headings on their own lines. It keeps the Arabic
@@ -226,7 +151,7 @@ Urdu, Arabic and English, and the Siri line says to ask in English or Arabic, si
 
 **3,832 / 4,000 characters.**
 
-## 6. What's New
+## 5. What's New
 
 Version 2.6.6, the release that adds the Urdu interface. The Urdu interface comes first: Al-Islam's Urdu "اردو انٹرفیس" and
 "زبان کا انتخاب", without its surah, hadith-book and tajweed-course lines (not Al-Adhan features), plus the
@@ -285,6 +210,40 @@ Translation notes:
 ```
 
 **2,220 / 4,000 characters.**
+
+## 6. Keywords
+
+Written for the name and subtitle above. No word repeats one of theirs (الاذان، نماز، کے، اوقات، قبلہ،
+ہجری، کیلنڈر، سحری، و، افطار); as in the Arabic field, a word without ال (اذان) or in another form (وقت beside
+اوقات, سحر beside سحری) is a search term of its own.
+
+```
+اذان,وقت,فجر,الارم,ٹریکر,سمت,نما,کمپاس,مکہ,اسلامی,چاند,رمضان,سحر,روزہ,عید,اذکار,دعا,تسبیح,مسجد,حلال
+```
+
+**99 / 100 characters.**
+
+Why these terms:
+- **اذان، وقت، فجر، الارم:** اذان as Urdu writes it, without the name's ال ("فجر کی اذان"); وقت, the singular,
+  for "نماز کا وقت" and "مغرب کا وقت" (the name has the plural اوقات); فجر and الارم for "فجر الارم" and
+  "نماز الارم", the alarm searches that adhan notifications answer.
+- **ٹریکر:** with the name's نماز, the app's own label نماز ٹریکر.
+- **سمت، نما، کمپاس، مکہ:** with the name's قبلہ, "سمت قبلہ" for the direction, "قبلہ نما" and "قبلہ کمپاس"
+  for the compass (Urdu calls it both ways), and "مکہ کی سمت" (the At a Glance board shows the distance to
+  Makkah).
+- **اسلامی، چاند:** with the subtitle's کیلنڈر, "اسلامی کیلنڈر"; "چاند کی تاریخ", the everyday Urdu for the
+  Hijri date, which also finds the 3D moon.
+- **رمضان، سحر، روزہ، عید:** the Ramadan Live Activity; سحر for "سحر و افطار", the other common phrasing
+  beside the subtitle's سحری; fasting (the At a Glance board's fasting window); the Islamic calendar's Eid
+  dates and their notifications.
+- **اذکار، دعا، تسبیح:** the adhkar and dua collections (Hisn al-Muslim among them) and the tasbih counter.
+- **مسجد، حلال:** the Masjid and Halal Food locators.
+
+Left out for room, to rotate in from App Analytics: افطاری، حصن، المسلم، جمعہ، قصر (for "نماز قصر",
+Traveling Mode)، تاریخ، مسلمان، وال پیپر. Deliberately excluded, as in the English `Keywords.md`: قرآن، تفسیر،
+حدیث، قاری، سورت، پارہ, and تجوید (the Islam tab has Tajweed Foundations, but no Quran reader, so most people
+who search it would be disappointed); those searches belong to Al-Islam and Al-Quran. If Apple's Urdu search
+turns out to match اذان inside الاذان, or سحر inside سحری, those two are redundant and are the first to swap.
 
 ## Glossary
 

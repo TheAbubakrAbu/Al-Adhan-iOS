@@ -475,6 +475,8 @@
 		72C30E912BCC649C00F54570 /* Adhan in Frameworks */ = {isa = PBXBuildFile; productRef = 72C30E902BCC649C00F54570 /* Adhan */; };
 		72C30E932BCC64A600F54570 /* Adhan in Frameworks */ = {isa = PBXBuildFile; productRef = 72C30E922BCC64A600F54570 /* Adhan */; };
 		72CCAE622D42CDAD00871A6A /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 72CCAE612D42CDAD00871A6A /* AppDelegate.swift */; };
+		2E6B5DB5A9114E8A62399B87 /* AppIcon Phone.icon in Resources */ = {isa = PBXBuildFile; fileRef = 11DF0E1479A8C507D2389D86 /* AppIcon Phone.icon */; };
+		502B02A0888AC10F2739E1FA /* AppIcon Watch.icon in Resources */ = {isa = PBXBuildFile; fileRef = 836367704054D22B973A8952 /* AppIcon Watch.icon */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -793,6 +795,8 @@
 		72CCAE892D42D55B00871A6A /* Info-Main.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "Info-Main.plist"; sourceTree = "<group>"; };
 		72CCAE8E2D42D86A00871A6A /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
 		72D04E1A3011729E000BB3F4 /* Logo.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = Logo.jpg; sourceTree = "<group>"; };
+		11DF0E1479A8C507D2389D86 /* AppIcon Phone.icon */ = {isa = PBXFileReference; lastKnownFileType = folder.iconcomposer.icon; path = "AppIcon Phone.icon"; sourceTree = "<group>"; };
+		836367704054D22B973A8952 /* AppIcon Watch.icon */ = {isa = PBXFileReference; lastKnownFileType = folder.iconcomposer.icon; path = "AppIcon Watch.icon"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -1412,6 +1416,8 @@
 				72CCAE892D42D55B00871A6A /* Info-Main.plist */,
 				72616D7F2D52F70D00A66C86 /* Info-Widget.plist */,
 				72728C992B3D18E600FAA3B3 /* Assets.xcassets */,
+				11DF0E1479A8C507D2389D86 /* AppIcon Phone.icon */,
+				836367704054D22B973A8952 /* AppIcon Watch.icon */,
 				72253BAD301DC77700F19DDC /* Adhan Sounds */,
 				725C5E2A3013ABBD00DFEC8B /* Fonts */,
 				72253B49301DC76000F19DDC /* Data */,
@@ -1564,6 +1570,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				2E6B5DB5A9114E8A62399B87 /* AppIcon Phone.icon in Resources */,
 				4C290F551E8443E1A3FCC330 /* AppShortcuts.strings in Resources */,
 				D5606D73F8274A1DA249299C /* InfoPlist.xcstrings in Resources */,
 				F9C81930B7204D87ABA36439 /* Localizable.xcstrings in Resources */,
@@ -1623,6 +1630,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				502B02A0888AC10F2739E1FA /* AppIcon Watch.icon in Resources */,
 				B4CF086457514088AA2BEFAD /* AppShortcuts.strings in Resources */,
 				0889675623024A6887750453 /* InfoPlist.xcstrings in Resources */,
 				0293F49C4A75414EBEFFFC62 /* Localizable.xcstrings in Resources */,
@@ -2277,7 +2285,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 2.6.6;
+				MARKETING_VERSION = 2.7.0;
 				PRODUCT_BUNDLE_IDENTIFIER = "com.Quran.Elmallah.Prayer-Times";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = YES;
@@ -2313,7 +2321,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 2.6.6;
+				MARKETING_VERSION = 2.7.0;
 				PRODUCT_BUNDLE_IDENTIFIER = "com.Quran.Elmallah.Prayer-Times";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = YES;
@@ -2344,7 +2352,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 2.6.6;
+				MARKETING_VERSION = 2.7.0;
 				PRODUCT_BUNDLE_IDENTIFIER = "com.Quran.Elmallah.Prayer-Times.watchkitapp";
 				PRODUCT_NAME = "Al-Adhan";
 				SDKROOT = watchos;
@@ -2378,7 +2386,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 2.6.6;
+				MARKETING_VERSION = 2.7.0;
 				PRODUCT_BUNDLE_IDENTIFIER = "com.Quran.Elmallah.Prayer-Times.watchkitapp";
 				PRODUCT_NAME = "Al-Adhan";
 				SDKROOT = watchos;
@@ -2408,7 +2416,7 @@
 					"@executable_path/Frameworks",
 					"@executable_path/../../Frameworks",
 				);
-				MARKETING_VERSION = 2.6.6;
+				MARKETING_VERSION = 2.7.0;
 				PRODUCT_BUNDLE_IDENTIFIER = "com.Quran.Elmallah.Prayer-Times.Widget";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SKIP_INSTALL = YES;
@@ -2436,7 +2444,7 @@
 					"@executable_path/Frameworks",
 					"@executable_path/../../Frameworks",
 				);
-				MARKETING_VERSION = 2.6.6;
+				MARKETING_VERSION = 2.7.0;
 				PRODUCT_BUNDLE_IDENTIFIER = "com.Quran.Elmallah.Prayer-Times.Widget";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SKIP_INSTALL = YES;
@@ -2464,7 +2472,7 @@
 					"@executable_path/../../Frameworks",
 					"@executable_path/../../../../Frameworks",
 				);
-				MARKETING_VERSION = 2.6.6;
+				MARKETING_VERSION = 2.7.0;
 				PRODUCT_BUNDLE_IDENTIFIER = "com.Quran.Elmallah.Prayer-Times.watchkitapp.Complication1";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = watchos;
@@ -2494,7 +2502,7 @@
 					"@executable_path/../../Frameworks",
 					"@executable_path/../../../../Frameworks",
 				);
-				MARKETING_VERSION = 2.6.6;
+				MARKETING_VERSION = 2.7.0;
 				PRODUCT_BUNDLE_IDENTIFIER = "com.Quran.Elmallah.Prayer-Times.watchkitapp.Complication1";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = watchos;

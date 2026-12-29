@@ -268,8 +268,16 @@ enum AppIdentifiers {
         || Bundle.main.url(forResource: "quran", withExtension: "qpk") != nil
 
     /// The app's App Store id (the number in its store URL): the review links and the update dialog
-    /// (AppUpdateCheck.swift) open the store page by it.
-    static let appStoreID = "6449729655"
+    /// (AppUpdateCheck.swift) open the store page by it. The app picks its own number from the
+    /// three by its bundle id, and these lines are the same in every app on purpose: this file is
+    /// merged into the companion apps, and a single written-out number arrived there unchanged, so
+    /// their "Leave a Review" and "Share" opened Al-Islam's page.
+    static let appStoreIDs = [
+        "com.Quran.Elmallah.Islamic-Pillars": "6449729655",
+        "com.Quran.Elmallah.Beginner-Quran": "6474894373",
+        "com.Quran.Elmallah.Prayer-Times": "6475015493",
+    ]
+    static let appStoreID = appStoreIDs[bundleIdentifier] ?? "6449729655"
     static var appStoreURL: URL { URL(string: "https://apps.apple.com/app/id\(appStoreID)")! }
 
     static let backgroundFetchPrayerTimesTaskIdentifier = "\(bundleIdentifier).fetchPrayerTimes"
